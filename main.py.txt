@@ -1,0 +1,19 @@
+# 1. Get 2 integers from the user: a start value and an end value.
+# 2. Between the start and end values, print the odd numbers
+# a. first print them to the screen.
+# b. then find and print the sum of these odd numbers.
+
+start = int(input("Enter the start value: "))
+end = int(input("Enter the end value: "))
+
+# Let's define a variable to hold the sum of the odd numbers
+total = 0
+
+print("Odd numbers: ")
+
+for number in range(start, end + 1):
+    if number % 2 != 0:   # if number is odd
+        print(number)
+        total += number
+
+print("Sum of the odd numbers: ", total)
